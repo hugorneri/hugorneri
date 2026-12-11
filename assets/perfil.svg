@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="294" viewBox="0 0 840 294">
+  <title>Identidade visual de Hugo Néri</title>
+  <defs>
+    <linearGradient id="panel" x2="100%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#050505"/>
+      <stop offset="1" stop-color="#171c18"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#c1d8c5" stroke-opacity=".09"/>
+    </pattern>
+    <linearGradient id="grid-fade">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".58" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="grid-mask"><rect width="840" height="294" fill="url(#grid-fade)"/></mask>
+    <clipPath id="frame"><rect width="840" height="294" rx="18"/></clipPath>
+    <style>
+      .signal { animation: signal 4s ease-out 1 both; }
+      .trace { animation: trace 4s ease-out 1 both; }
+      @keyframes signal {
+        0%, 100% { opacity: .32; }
+        38% { opacity: 1; }
+      }
+      @keyframes trace {
+        0% { stroke-dashoffset: 248; opacity: 0; }
+        18% { opacity: 1; }
+        74% { stroke-dashoffset: 0; opacity: 1; }
+        100% { stroke-dashoffset: 0; opacity: .56; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .signal, .trace { animation: none; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="840" height="294" fill="url(#panel)"/>
+    <rect width="840" height="294" fill="url(#grid)" mask="url(#grid-mask)"/>
+    <path d="M36 48h24m-12-12v24M780 48h24m-12-12v24M36 246h24m-12-12v24M780 246h24m-12-12v24" fill="none" stroke="#c1d8c5" stroke-opacity=".28"/>
+    <g fill="none" stroke="#a8baac" stroke-opacity=".45" stroke-width="1.5">
+      <path d="M558 68h72l38 79h76M527 147h141M558 226h72l38-79"/>
+      <circle cx="668" cy="147" r="41" stroke-opacity=".22"/>
+      <circle cx="668" cy="147" r="56" stroke-dasharray="2 7" stroke-opacity=".26"/>
+    </g>
+    <path class="trace" d="M558 68h72l38 79h76" pathLength="248" fill="none" stroke="#beecab" stroke-width="2.4" stroke-dasharray="248" opacity=".56"/>
+    <g fill="#111612" stroke="#beecab" stroke-width="2">
+      <circle cx="558" cy="68" r="5"/>
+      <circle cx="527" cy="147" r="5"/>
+      <circle cx="558" cy="226" r="5"/>
+      <circle cx="744" cy="147" r="7"/>
+    </g>
+    <circle class="signal" cx="668" cy="147" r="22" fill="#beecab" opacity=".32"/>
+    <circle cx="668" cy="147" r="10" fill="#beecab"/>
+    <text x="66" y="95" fill="#beecab" font-family="Consolas, monospace" font-size="19" font-weight="700" letter-spacing="2.2">NERI CONSULTORIA</text>
+    <text x="60" y="171" fill="#f5f7f5" font-family="Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-3">Hugo Néri</text>
+    <text x="66" y="219" fill="#c4cec6" font-family="Consolas, monospace" font-size="23">Sites, sistemas e automações</text>
+  </g>
+  <rect x=".5" y=".5" width="839" height="293" rx="17.5" fill="none" stroke="#6f8074" stroke-opacity=".55"/>
+</svg>

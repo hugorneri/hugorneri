@@ -1,16 +1,17 @@
-# Hugo Néri
+![Hugo Néri · Neri Consultoria · Sites, sistemas e automações](./assets/perfil.svg)
 
-Sites, sistemas e automações para tirar trabalho repetido do caminho.
+Na **Neri Consultoria**, desenvolvo sites e sistemas web e crio robôs que conectam planilhas, portais e APIs para tirar trabalho repetitivo do caminho.
 
-Trabalho na [Neri Consultoria](https://www.nericonsultoria.com.br): páginas, sistemas web e robôs que conectam planilha, portal e API.
+[**Site da Neri Consultoria** ↗](https://www.nericonsultoria.com.br) &nbsp;·&nbsp; [**LinkedIn** ↗](https://www.linkedin.com/in/hugo-n%C3%A9ri-855a95228/)
 
-## No que eu mexo
+## Projetos em destaque
 
-- Python, FastAPI e telas para quem não vive no terminal
-- Automações de navegador e integrações
-- React e TypeScript quando o produto precisa de tela
+- [**Portal da Transparência**](https://github.com/hugorneri/desafiohiperautomacao) · Robô em Python com API em FastAPI.
+- [**Automação de contratos**](https://github.com/hugorneri/automacao-contratos) · Preenche contratos a partir de fichas de empregados em PDF.
+- [**FGTS Digital**](https://github.com/hugorneri/automacao-FGTS) · Baixa guias para vários CNPJs a partir de uma planilha.
+- [**DCTFWeb**](https://github.com/hugorneri/RPA-DCTFWEB) · Baixa guias DARF no e-CAC a partir de uma planilha.
+- [**Gerenciador de certificados**](https://github.com/hugorneri/gerenciador-certificado) · Acompanha a validade dos certificados digitais e avisa por e-mail.
 
-## Por onde falar
+## Ferramentas
 
-- Site: [nericonsultoria.com.br](https://www.nericonsultoria.com.br)
-- LinkedIn: [Hugo Néri](https://www.linkedin.com/in/hugo-néri-855a95228/)
+`Python` · `FastAPI` · `React` · `TypeScript`
